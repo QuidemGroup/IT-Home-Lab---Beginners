@@ -33,5 +33,5 @@ Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
 
 ## IT Home Lab - Part 05
 Part 5 provides a detailed guide on setting up Proxmox, configuring a public domain, and establishing basic networking.<br/>
-Youtube Link: https://youtu.be/JHgPqjXeJi4<br/>
+Youtube Link: https://youtu.be/Xs6ZzdEMs6w<br/>
 Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
