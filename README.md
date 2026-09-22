@@ -23,7 +23,7 @@ Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
 
 ## IT Home Lab - Part 03B
 Part 3B provides a detailed guide on setting up and running Hyper-V on a Windows Host.<br/>
-Youtube Link: https://youtu.be/ETXbQphYb8U<br/>
+Youtube Link: https://youtu.be/rJYyMAZEVIA<br/>
 Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
 
 ## IT Home Lab - Part 04
