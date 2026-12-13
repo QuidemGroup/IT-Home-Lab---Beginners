@@ -35,3 +35,8 @@ Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
 Part 5 provides a detailed guide on setting up Proxmox, configuring a public domain, and establishing basic networking.<br/>
 Youtube Link: https://youtu.be/Xs6ZzdEMs6w<br/>
 Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
+
+## IT Home Lab - Part 06
+Part 6 provides a detailed guide on setting up a pfSense firewall VM on Proxmox. It also talks about setting up firewall rules, VPNs, etc., along with setting up a VLAN-aware inexpensive switch.<br/>
+Youtube Link: https://youtu.be/DZIomehudj4?si=8C6cnBrlFoZBF_5A<br/>
+Github Repo: https://github.com/QuidemGroup/IT-Home-Lab---Beginners/tree/main
